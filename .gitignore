@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+venv312/
+.env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Temporary Files
+*.tmp
+.DS_Store
